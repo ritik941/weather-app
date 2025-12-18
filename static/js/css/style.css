@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at center, #0d1b2a, #000000); /* space effect */
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+#globe-container {
+  width: 100%;
+  height: 100vh; /* full height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+}
+
+#search-box {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  padding: 15px 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+}
+
+#search-box input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+#search-box button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #1e90ff;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#search-box button:hover {
+  background: #4682b4;
+}
+
+#weather-info {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px 20px;
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+  color: white;
+  font-size: 1.1em;
+}
